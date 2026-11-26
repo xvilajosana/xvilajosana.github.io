@@ -649,7 +649,7 @@ Outside academia, I enjoy the mountains, trail running and cycling. I am also dr
 <div lang="ca">
   <p>Una petita mostra de <em>Mirall</em>, un recull de poemes en català. Una mirada sobre la identitat, la llibertat, el temps i les preguntes que ens acompanyen.</p>
   <p>
-  <a href="docs/mirall.pdf" target="_blank" rel="noopener"
+  <a href="mirall.pdf" target="_blank" rel="noopener"
      style="display:inline-block; padding:8px 16px; border:1px solid #527f86; border-radius:6px; color:#527f86; font-weight:600;">
     ↓ Descarrega una mostra més extensa del poemari (PDF)
   </a>
