@@ -54,7 +54,7 @@ description: Professor, researcher and entrepreneur working on sustainable cyber
 <div class="xv-grid" aria-label="Career highlights">
   <div class="xv-stat"><strong>140+</strong><span>Journal and conference papers</span></div>
   <div class="xv-stat"><strong>32</strong><span>Patents</span></div>
-  <div class="xv-stat"><strong>5</strong><span>IETF RFCs</span></div>
+  <div class="xv-stat"><strong>6</strong><span>IETF RFCs</span></div>
 </div>
 
 <p class="xv-muted">Career figures based on my 2026 academic CV and institutional research profile.</p>
@@ -504,6 +504,7 @@ A central part of my research has been translating new networking concepts into 
 
 ### IETF RFCs
 
+- **[RFC 9913](https://www.rfc-editor.org/rfc/rfc9913)** · 2026 — Reliable and Available Wireless (RAW) Technologies.
 - **[RFC 9033](https://www.rfc-editor.org/rfc/rfc9033)** · 2021 — 6TiSCH Minimal Scheduling Function (MSF).
 - **[RFC 9030](https://www.rfc-editor.org/rfc/rfc9030)** · 2021 — An Architecture for IPv6 over the Time-Slotted Channel Hopping (TSCH) Mode of IEEE 802.15.4.
 - **[RFC 8578](https://www.rfc-editor.org/rfc/rfc8578)** · 2019 — Deterministic Networking Use Cases.
@@ -647,6 +648,12 @@ Outside academia, I enjoy the mountains, trail running and cycling. I am also dr
 
 <div lang="ca">
   <p>Una petita mostra de <em>Mirall</em>, un recull de poemes en català. Una mirada sobre la identitat, la llibertat, el temps i les preguntes que ens acompanyen.</p>
+  <p>
+  <a href="docs/mirall.pdf" target="_blank" rel="noopener"
+     style="display:inline-block; padding:8px 16px; border:1px solid #527f86; border-radius:6px; color:#527f86; font-weight:600;">
+    ↓ Descarrega una mostra més extensa del poemari (PDF)
+  </a>
+  </p>
   <article class="xv-poem">
     <h3>Mirall</h3>
     <p>Caminem sobre un mirall,<br><span style="padding-left:1.1em">Descalços</span></p>
