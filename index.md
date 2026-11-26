@@ -1,114 +1,174 @@
+---
+layout: default
+title: Xavier Vilajosana
+description: Professor, researcher and entrepreneur working on sustainable cyber-physical systems, wireless networks and technology transfer.
+---
 
-Xavier Vilajosana
------------------
+<style>
+  .xv-hero { padding: 0 0 1.1rem; margin-bottom: 1.6rem; border-bottom: 1px solid #e4e7eb; }
+  .xv-hero h1 { font-size: clamp(2rem, 5vw, 2.65rem); line-height: 1.08; letter-spacing: -.045em; margin: .2rem 0 .65rem; }
+  .xv-kicker { color: #476b75; font-size: .76rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; margin: 0 0 .5rem; }
+  .xv-role { font-size: 1.04rem; line-height: 1.55; margin-bottom: 1rem; }
+  .xv-links, .xv-nav { display: flex; flex-wrap: wrap; gap: .4rem .85rem; align-items: center; }
+  .xv-links { margin: 1rem 0; font-size: .9rem; }
+  .xv-nav { border-top: 1px solid #e4e7eb; padding-top: .8rem; font-size: .82rem; }
+  .xv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: .6rem; margin: 1.15rem 0; }
+  .xv-stat, .xv-card { box-sizing: border-box; border: 1px solid #dfe6e8; border-radius: 9px; padding: .8rem .85rem; background: #f8fafb; color: #35444c; overflow-wrap: anywhere; }
+  .xv-stat strong { display: block; font-size: 1.55rem; line-height: 1.2; letter-spacing: -.04em; color: #234e59; }
+  .xv-stat span { display: block; margin-top: .2rem; font-size: .78rem; }
+  .xv-card strong { display: block; color: #234e59; margin-bottom: .35rem; }
+  .xv-card p { margin: 0; font-size: .88rem; line-height: 1.5; }
+  .xv-feature { border-left: 3px solid #527f86; padding: .2rem 0 .2rem .9rem; margin: 1.3rem 0; }
+  .xv-feature p { margin: .4rem 0; }
+  .xv-archive { border: 1px solid #dfe6e8; border-radius: 8px; padding: .75rem .9rem; margin: .75rem 0 1rem; overflow-wrap: anywhere; }
+  .xv-archive summary { cursor: pointer; font-weight: 600; }
+  .xv-archive[open] summary { margin-bottom: .9rem; }
+  .xv-poem { margin: 1.15rem 0 1.4rem; padding: 1rem 1.1rem; border-left: 2px solid #a8b8b7; background: #f8faf9; color: #344344; }
+  .xv-poem h3 { font-family: Georgia, serif; font-size: 1.2rem; margin: 0 0 .7rem; color: #234e59; }
+  .xv-poem p { font-family: Georgia, serif; font-size: 1rem; line-height: 1.7; margin: 0 0 .75rem; }
+  .xv-poem p:last-child { margin-bottom: 0; }
+  .xv-muted { font-size: .8rem; color: #58656c; }
+  @media (max-width: 430px) { .xv-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 330px) { .xv-grid { grid-template-columns: 1fr; } }
+</style>
 
-Wireless Networks Research Lab (WiNe)  
-Universitat Oberta de Catalunya  
-Rambla Poblenou 156 
-08018, Barcelona, Catalonia, Spain  
-  
-E-mail: [xvilajosana\[at\]uoc\[dot\]edu](mailto:xvilajosana@uoc.edu)  
+<div class="xv-hero">
+  <p class="xv-kicker">Research · Engineering · Innovation</p>
+  <h1>Xavier Vilajosana</h1>
+  <p class="xv-role"><strong>Full Professor · ICREA Academia</strong><br>
+  Vice-Rector for Research, Knowledge Transfer and Entrepreneurship<br>
+  Universitat Oberta de Catalunya (UOC), Barcelona</p>
+  <p>I work at the intersection of wireless communications, embedded systems and sustainability, exploring how we can build connected technologies that are more efficient, reliable and environmentally responsible.</p>
+  <div class="xv-links">
+    <a href="mailto:xvilajosana@uoc.edu">Email</a>
+    <a href="https://scholar.google.es/citations?user=wYpNpTEAAAAJ&amp;hl=ca">Google Scholar</a>
+    <a href="https://orcid.org/0000-0002-3020-427X">ORCID</a>
+    <a href="https://recerca.uoc.edu/investigadores/882869/detalle?lang=en">UOC Research Profile</a>
+    <a href="https://github.com/xvilajosana">GitHub</a>
+  </div>
+  <nav class="xv-nav" aria-label="Page sections">
+    <a href="#about-me">About</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#standards">Standards</a><a href="#technology-transfer">Transfer</a><a href="#phd-supervision">PhD supervision</a><a href="#beyond-research">Personal</a>
+  </nav>
+</div>
 
-About Me
---------
+<div class="xv-grid" aria-label="Career highlights">
+  <div class="xv-stat"><strong>140+</strong><span>Journal and conference papers</span></div>
+  <div class="xv-stat"><strong>32</strong><span>Patents</span></div>
+  <div class="xv-stat"><strong>5</strong><span>IETF RFCs</span></div>
+</div>
 
-Xavier Vilajosana, received his B.S. and M.S degree from the Technical University of Catalonia (2002) (2004) and Ph.D. (2009) degree from the Open University of Catalonia, all in Computer Science Engineering. Xavier is co-founder of Worldsensing. He is also full professor and ICREA Academia researcher at the Computer Science, Telecommunications and Multimedia department at the Open University of Catalonia. From 2011 to 2014, Xavier was visiting Professor at the EECS department of the University of California Berkeley being awarded with a prestigious Fulbright fellowship. He has also been senior researcher at the HP R&D Labs for a period of 3 years and research engineer at France Telecom R&D Labs, Paris in 2008. Xavier has been one of the main promoters of low power wireless standards fostering its application to industrial fields. He also contributed to the industrialization and introduction of Low Power Wide Area Networks to urban scenarios through Worldsensing. Xavier is author of different RFCs at the IETF, as part of his standardization activities for low power industrial networks. Xavier is contributing actively at the IETF 6TiSCH, Detnet and RAW Working Groups. Xavier holds more than 30 patents, more than 70 high impact journal publications and has contributed with several demos, tutorials and courses in the field of low power wireless networks. He has also participated in the creation of other startup companies beyond Worldsensing, being Sensefileds and OpenMote Technologies two of the successful ones. Some of his works have been awarded in the major conferences in the communications and sensorics areas such as IEEE INFOCOM, Globecom and IEEE Sensors. He has also received different entrepreneurship awards on behalf of Worldsensing such as the prestigious IBM SmartCap Global award back in 2011.  Xavier is an IEEE Senior Member and founding member of the IEEE Sensors Council in Spain. Xavier is also a member of the LoRaWAN Alliance and advisor of the European Processor Initiative (EPI).
+<p class="xv-muted">Career figures based on my 2026 academic CV and institutional research profile.</p>
 
-Internet Drafts (IETF)
-----------------------
+## About me
 
-### WG adopted drafts and RFC Standards
+I am a Full Professor and ICREA Academia researcher at the [Universitat Oberta de Catalunya](https://www.uoc.edu/en), where I co-lead the [Wireless Networks Research Lab (WiNe Lab)](https://wine.rdi.uoc.edu/index.php/researchers/), within the UOC-TECH research centre (Ethical Technologies and Connectivity for Humanity). I also serve as Vice-Rector for Research, Knowledge Transfer and Entrepreneurship, working to strengthen research, interdisciplinarity, international collaboration and the connection between science and society.
 
-1.  Xavier Vilajosana, Kris Pister, Thomas Watteyne. IETF Internet draft. “Minimal IPv6 over the TSCH Mode of IEEE 802.15.4e (6TiSCH) Configuration”.  IETF 2017. [RFC8180](https://tools.ietf.org/html/rfc8180) 
-  
-2.  Qin Wang, Xavier Vilajosana, Thomas Watteyne. IETF Internet draft. “6TiSCH Operation Sublayer (6top) Protocol (6P)”. IETF 2018. [RFC8480](https://tools.ietf.org/html/rfc8480)
-  
-3.  E.Grosmann, C.Gunter, P.Thubert, X. Vilajosana, et. al, “Deterministic networking use cases”. IETF 2019. [RFC8578](https://tools.ietf.org/html/rfc8578)
-  
-4.  Tengfei Chang, Malisa Vucinic, Xavier Vilajosana, S. Duquennoy, D. Dujovne. IETF Internet draft. “6TiSCH Minimal Scheduling Function (MSF). IETF 2021. [RFC9033](https://tools.ietf.org/html/rfc9033) 
+My career has evolved between academia, industrial R&D and entrepreneurship. I received my engineering degrees from the Universitat Politècnica de Catalunya (UPC) and my PhD in Computer Science from UOC in 2009. A Fulbright fellowship brought me to Kris Pister's research group at UC Berkeley, where I worked on low-power wireless networks and their standardization. Later, at HP Labs, I led R&D on thermal control for Multi Jet Fusion 3D printing. I returned to academia in 2016 and became Full Professor in 2018.
 
-1.  Pascal Thubert,Thomas Watteyne, Xavier Vilajosana, Kris Pister, Mališa Vučinić, Michael Richardson, Tero Kivinen, Maria Rita Palattella, Simon Duquennoy, Qin Wang, Rene Struik, Robert Assimiti. IETF Internet draft. An Architecture for IPv6 over the Time-Slotted Channel Hopping (TSCH) Mode of IEEE 802.15.4. IETF 2021. [RFC9030](https://tools.ietf.org/html/rfc9030) 
-  
+I am a co-founder of Worldsensing and have participated in the creation of OpenMote Technologies and SenseFields. I believe research is particularly rewarding when fundamental ideas lead to real systems, open technologies and new opportunities for others.
 
-### Other non-WG drafts
+<details class="xv-archive" markdown="1">
+<summary>Academic and industrial trajectory</summary>
 
-1.  X. Vilajosana, P.Tuset, B. Martinez, J. Munoz ¨Global Time Distribution in 6TiSCH Networks¨ IETF 2018. draft-vilajosana-6tisch-globaltime
-  
-2.  J. Munoz, X. Vilajosana, T. Chang ¨Problem Statement for Generalizing 6TiSCH to Multiple PHYs¨ IETF 2018. draft-munoz-6tisch-multi-phy-nodes
+- **2018–present · UOC** — Full Professor; ICREA Academia researcher.
+- **2016–present · WiNe Lab, UOC** — Principal investigator and research team co-lead.
+- **2014–2016 · HP Labs** — Senior R&D Engineer, sensor systems and thermal control for additive manufacturing.
+- **2011–2014 · UC Berkeley, EECS** — Fulbright visiting postdoctoral researcher, Kris Pister's lab.
+- **2008–2011 · UOC** — Lecturer.
+- **2007–2008 · Orange Labs (France Telecom), Paris** — R&D researcher.
+- **2009 · UOC** — PhD in Computer Science.
+- **2002 and 2004 · UPC** — Undergraduate and master's engineering degrees.
 
-Patents
--------
-1. Borja Martinez, Guillem Boquet, Xavier Vilajosana, Anand Ganesh Dabak, Jianwei Zhou,Kaichien Tsai, Danil Shalumov. ADAPTIVE ANCHOR SELECTION AND TARGET POSITION ESTIMATION. US Patent application: 17/522,732. Filed on Nov 9, 2021. 
+</details>
 
-1.  Jon Lejarreta, Joan Melia, Xavier Vilajosana. "Systems for detecting moisture and methods". PCT/EP2020/080466. OEPM. 29 October 2020
+## Research
 
-1.  Borja Martinez, Xavier Vilajosana, Cristina Cano, Marc Guerrero. "ENABLING A COMPUTING RESOURCE OF A COMPUTING POOL". PCT/EP2019/086049. EPO. 19 December 2019
+My research focuses on cyber-physical systems, from the physical device and its energy constraints to communication protocols, positioning and large-scale deployments. I am particularly interested in the trade-offs between performance, autonomy, reliability and environmental impact.
 
-1.  Xavier Vilajosana, Joan Melia. "MOISTURE SENSORS". PCT/EP18382616.3. OEPM. 17 August 2018
+<div class="xv-grid">
+  <div class="xv-card"><strong>Sustainable &amp; ambient IoT</strong><p>Battery-free sensing, ambient backscatter, biodegradable electronics and circular design of connected devices.</p></div>
+  <div class="xv-card"><strong>Low-power wireless networks</strong><p>Industrial IoT, TSCH, 6TiSCH, LoRaWAN, LPWAN protocols and dependable communications.</p></div>
+  <div class="xv-card"><strong>Precise positioning</strong><p>Energy-efficient GNSS and RTK, indoor localization and monitoring of critical infrastructure.</p></div>
+  <div class="xv-card"><strong>Future network architectures</strong><p>Non-terrestrial networks, 5G/6G, Open RAN and the integration of constrained devices into cellular infrastructures.</p></div>
+  <div class="xv-card"><strong>Embedded &amp; edge systems</strong><p>Energy-aware sensing, adaptive computation, resource-constrained systems and industrial applications.</p></div>
+</div>
 
-1.  Xavier Vilajosana, Borja Martinez, Ferran Adelantado, Pere Tuset. “DRIFT CORRECTION IN A WIRELESS NETWORK”. PCT/EP2016/067541. EPO. 22 July 2016.
-  
-1.  Xavier Vilajosana. CONTROLLING HEATING IN ADDITIVE MANUFACTURING. PCT/US2016/043667. 20 July 2016
-  
-1.  Pere Tuset, Sheila Cabello, Xavier Vilajosana. “Printhead Maintenance Apparatus” PCT/US2016/043866. 25 July 2016. 
-  
-1.  Pere Tuset, Sheila Cabello, Xavier Vilajosana. “Indication of Similarity for Drop Detector Signals”. PCT/US2016/043887. 25 July 2016
-  
-1.  Francesc Salas Roura, Gonzalo Gaston, Xavier Vilajosana. CONNECTION DETERMINATION IN PRINTING APPARATUS PCT/EP2016/064760. June 2016
-  
-1.  Xavier Vilajosana, Sascha De Pena, Sebastia Cortes. PRINTER WARMING DEVICE CONTROL. PCT/US2016/032078. May 2016
-  
-1.  Xavier Vilajosana, Sascha De Pena, Sergi Puigardeu, David Ramirez. TEMPERATURE CONTROL PRIOR TO FUSION. PCT/EP2016/060698. May 2016
-  
-1.  Pol Fornos, Sergi Puigardeu, Xavier Vilajosana. “Thermal Contributions Between Layers”. PCT/EP2016/060665. May 2016
-  
-1.  Xavier Vilajosana, Marina Ferran Farras, Esteve Comas “Increased fusing reliability by fuse lamp load balancing in 3D Multijet Fusion” 84471365. PD020365PCT. May 2016.
-  
-10.  Vilajosana, Xavier, Sergi Puigardeu, Pol Fornos, David Ramirez, Sacha de Pena BUILD SURFACE HEAT CONTROL. PCT/EP2016/056961. April 2016
-  
-11.  Vilajosana, Xavier, Cortes, Sebastia, Dominguez, Pablo, Diego Javier Mostaccio, Sascha de Pena “Detecting Recoater and Powder Delivery failures using thermal information in 3D MJF”.PCT/EP2016/056059. April 2016
-  
-12.  Vilajosana, Xavier, Cortes, Sebastia, Dominguez, Pablo “MONITORING DELIVERY OF BUILD MATERIAL IN ADDITIVE MANUFACTURING SYSTEMS”. PCT/EP2016/056055
-  
-13.  Marina Ferran, Juan Manuel Valero, Xavier Vilajosana. DETERMINING TEMPERATURE OF PRINT ZONE IN ADDITIVE MANUFACTURING SYSTEM. Oct 27, 2015. PCT/EP2015/074914.
-  
-14.  Xavier Vilajosana, Sebastia Cortes, Yngvar Rossow. Dynamic Fusing Using Image and Temperature Information in 3D MJF. Oct 05, 2015. PCT/EP2015/072937
-  
-15.  Xavier Vilajosana, Sebastia Cortes, Yngvar Rossow TEMPERATURE DETERMINATION IN ADDITIVE MANUFACTURING SYSTEMS Sept 28, 2015. PCT/EP2015/072289
-  
-16.  Xavier Vilajosana, Pol Fornos, David Ramirez, Sergio Puigardeu, Alejandro Manuel De Pena FILTERING TEMPERATURE DISTRIBUTION DATA OF BUILD MATERIAL Aug 20, 2015 PCT/US2015/046020
-  
-17.  Xavier Vilajosana, Pere Tuset, Diego Javier Mostaccio. THERMAL CONTROL SYSTEMS AND METHODS THEREFOR. PCT/EP2015/066787. 22 Jul 2015
-  
-18.  Xavier Vilajosana, Pere Tuset, Diego Javier Mostaccio. OBJECT GENERATION TEMPERATURE MEASUREMENT. PCT/EP2015/066675. 22 Jul 2015
-  
-19.  Xavier Vilajosana, Sebastia Cortes i Herms, Alejandro Manuel De Peña. GENERATING THREE-DIMENSIONAL OBJECTS. 17 Apr 2015 PCT/US2015/026355 84159782 700220319WO01
-  
-20.  Xavier Vilajosana, Pol Fornos, Sergio Puigardeu, David Ramirez, “Determining a parameter of a process associated with a 3D printing process” PCT/EP2015/058061. 700220583WO01 Apr 14, 2015
-  
-21.  Xavier Vilajosana, Alejandro Manuel De Pena, Sebastia Cortes i Herms. FABRICATING THREE DIMENSIONAL OBJECTS 28 Jan 2015 PCT/EP2015/051963, 84114272, 700220024WO01
-  
-22.  Xavier Vilajosana, Sebastia Cortes i Herms, Yngvar Rossow Sethne. DETERMINING HEATER MALFUNCTION 28 Jan 2015, PCT/US2015/013223, 84117343, 700219041WO01
-  
-23.  Sebastia Cortes i Herms, Xavier Vilajosana, Jun Zeng. PRINT DEAD ZONE IDENTIFICATION 28 Jan 2015 PCT/US2015/013225, 84117347, 700219042WO01
-  
-24.  Xavier Vilajosana, Pere Tuset, Pol Fornos. ANTICIPATING MAINTENANCE IN A PRINTING DEVICE 28 Jan 2015, PCT/US2015/011109, 84117390, 700219023WO01
-  
-25.  Pere Tuset, Xavier Vilajosana. “Method and apparatus for sending and receiving data in a machine to machine wireless network”. PCT/EP2013/061296 N/Ref.: 20121318 ID02626968. WO2014/191052 A1
-  
-26.  Xavier Vilajosana,Sebastia Cortes,Yngvar Rossow. “Lamp Control using image and temp feedback in 3D LAP sintering”. PCT/EP2014/071240 N/Ref.: 700218721WO01
-  
-27.  Sebastia Cortes, Xavier Vilajosana, Scott White. “Optimal cool-down time calculation based on batch content” PCT/US2014/58337 N/Ref.: 700218652WO01
-  
-28.  Sebastia Cortes, Jun Zeng, Xavier Vilajosana. “Virtual Build Beds for 3D printers”. PCT/US2014/58158. N/Ref.: 700218894WO01
+## Projects
 
-Publications
-------------
-### Journals Under Review
+<div class="xv-feature">
+  <p class="xv-kicker">Featured project · 2026–2029</p>
+  <h3><a href="https://cordis.europa.eu/project/id/101256099">GAIA — Bridging Sustainability and Ubiquity in Next-Gen IoT</a></h3>
+  <p><strong>EIC Pathfinder Open · Project Coordinator · €3M consortium funding</strong></p>
+  <p>GAIA explores how biodegradable electronics, ambient cellular backscatter and ultra-low-power sensing can be combined into connected devices that operate without batteries and are designed to degrade after use. The project brings together researchers in materials, electronics and communications to investigate a more circular approach to the Internet of Things.</p>
+  <p><a href="https://cordis.europa.eu/project/id/101256099">Project on CORDIS</a> · <a href="https://recerca.uoc.edu/proyectos/1530375/detalle">UOC project profile</a></p>
+</div>
 
- 
+### Other ongoing collaborations
+
+- **EMPOWER-6G** (2023–2027) — MSCA Doctoral Network on converged optical and wireless configurations and cell-free 6G technologies. Researcher.
+- **[NEWTON](https://recerca.uoc.edu/proyectos/1862564/detalle)** (2026–2030) — MSCA Doctoral Network on converged wireless-optical configurations and cell-free 6G access networks. Researcher.
+
+### Selected previous projects
+
+| Project | Period | Role |
+|:--|:--|:--|
+| 6GSATNET — 6G non-terrestrial networks | 2022–2025 | PI |
+| SUNCLOUD — Sustainable cloud continuum | 2022–2025 | PI |
+| RF-VOLUTION — Sustainable connectivity | 2021–2025 | PI |
+| 3DSTORE — 3D-printed solid-state batteries | 2021–2022 | UOC team PI |
+| Open Digital Aquaculture | 2019–2021 | PI |
+| FeMIoT — IoT research and transfer | 2019–2023 | UOC team PI |
+| Dual-band LPWAN — Cisco award | 2019–2020 | PI |
+| SPOTLIGHT — MSCA ITN | 2016–2021 | Researcher |
+
+[More research projects and funding at UOC](https://recerca.uoc.edu/investigadores/882869/detalle?lang=en)
+
+## Publications
+
+For my broader publication record and bibliographic updates, see [Google Scholar](https://scholar.google.es/citations?user=wYpNpTEAAAAJ&hl=ca), [ORCID](https://orcid.org/0000-0002-3020-427X) and the [UOC research portal](https://recerca.uoc.edu/investigadores/882869/publicaciones?lang=en).
+
+### Recent publications · 2026
+
+- **[On the Preamble Influence on LoRa Interference](https://doi.org/10.1109/JIOT.2026.3686115)**  
+  L. Scalambrin, H. Sallouha, S. Pollin, X. Vilajosana. *IEEE Internet of Things Journal*, 13(13), 28656–28670, 2026.
+- **[Experimental Validation of Duty-Cycled RTK GNSS Positioning for Low-Power High-Precision Quasi-Static Monitoring](https://doi.org/10.1109/TAES.2026.3662317)**  
+  G. Boquet, X. Vilajosana, B. Martinez. *IEEE Transactions on Aerospace and Electronic Systems*, 62, 6008–6021, 2026. [Open access](https://hdl.handle.net/10609/154520).
+- **[Time Slotted Channel Hopping: Emerging Research and the Road Ahead](https://doi.org/10.1016/j.adhoc.2026.104172)**  
+  Y. Yuan, T. Watteyne, X. Vilajosana, T. Chang. *Ad Hoc Networks*, 186, 104172, 2026.
+- **[A Comprehensive Synchronization Model for Joining Optimization of 6TiSCH Networks](https://doi.org/10.1109/JIOT.2025.3646637)**  
+  T. Chang, T. Watteyne, X. Vilajosana. *IEEE Internet of Things Journal*, 13(6), 11524–11536, 2026. [Open access](https://hdl.handle.net/10609/156440).
+- **[Adapting LoRaWAN to the Open-RAN Architecture](https://doi.org/10.1109/MNET.2025.3570161)**  
+  S. Alfayoumi, J. Melià-Seguí, X. Vilajosana. *IEEE Network*, 40(1), 294–303, 2026. [Open access](https://hdl.handle.net/10609/156434).
+
+### Recent publications · 2025
+
+- **[A Lightweight Algorithm for Efficient Synchronization in LoRaWAN Class-B Networks](https://doi.org/10.1109/JIOT.2025.3582443)**  
+  L. Scalambrin, A. Zanella, X. Vilajosana. *IEEE Internet of Things Journal*, 12(16), 32749–32764, 2025.
+- **[An Open Testbed for O-RAN Experimentation with AI-Enabled Control and Monitoring](https://doi.org/10.1016/j.iot.2025.101729)**  
+  R. Parada, X. Vilajosana, S. Alfayoumi, J. Serra, O. Font-Bach, P. Dini. *Internet of Things*, 33, 2025.
+- **[Low-Cost RFID-Based Sensor Integrated in Textile for Noninvasive Pervasive Hydration Monitoring](https://doi.org/10.1109/JSEN.2023.3339117)**  
+  J. Melià-Seguí, R. Bhattacharyya, S. López-Soriano, X. Vilajosana, S. E. Sarma. *IEEE Sensors Journal*, 25(15), 27823–27833, 2025.
+- **[Seamless Energy-Aware Hybrid Cloud](https://doi.org/10.1016/j.rineng.2025.105239)**  
+  I. Pisa, X. Vilajosana, B. Martinez. *Results in Engineering*, 26, 2025.
+
+### Selected earlier work
+
+- **[Feasibility of Providing High-Precision GNSS Correction Data Through Non-Terrestrial Networks](https://doi.org/10.1109/TIM.2024.3453319)** — G. Boquet, X. Vilajosana, B. Martinez. *IEEE Transactions on Instrumentation and Measurement*, 2024.
+- **[Low-Power Satellite Access Time Estimation for Internet of Things Services over Non-Terrestrial Networks](https://doi.org/10.1109/JIOT.2023.3298017)** — G. Boquet et al. *IEEE Internet of Things Journal*, 2024.
+- **[Challenges and Opportunities for Simultaneous Multifunctional Wireless Networks in the UHF Band](https://doi.org/10.1109/MCOM.001.2200345)** — X. Vilajosana et al. *IEEE Communications Magazine*, 2023.
+- **[LR-FHSS: Overview and Performance Analysis](https://doi.org/10.1109/MCOM.001.2000627)** — G. Boquet et al. *IEEE Communications Magazine*, 2021.
+- **[IETF 6TiSCH: A Tutorial](https://doi.org/10.1109/COMST.2019.2939407)** — X. Vilajosana et al. *IEEE Communications Surveys & Tutorials*, 2020.
+- **[A Channel Measurement Campaign for mmWave Communication in Industrial Settings](https://scholar.google.com/scholar?q=A+Channel+Measurement+Campaign+for+mmWave+Communication+in+Industrial+Settings)** — C. Cano, G. H. Sim, A. Asadi, X. Vilajosana. *IEEE Transactions on Wireless Communications*, 2021 (online 2020).
+- **[Exploring the Performance Boundaries of NB-IoT](https://scholar.google.com/scholar?q=Exploring+the+Performance+Boundaries+of+NB-IoT)** — B. Martinez, F. Adelantado, A. Bartoli, X. Vilajosana. *IEEE Internet of Things Journal*, 2019.
+- **[Understanding the Limits of LoRaWAN](https://doi.org/10.1109/MCOM.2017.1600613)** — F. Adelantado et al. *IEEE Communications Magazine*, 2017.
+- **[Industrial Wireless IP-Based Cyber-Physical Systems](https://scholar.google.com/scholar?q=Industrial+Wireless+IP-Based+Cyber-Physical+Systems)** — T. Watteyne et al. *Proceedings of the IEEE*, 2016.
+
+<details class="xv-archive" markdown="1">
+<summary>Publication archive — journals, conferences, demos and tutorials</summary>
+
+The following list preserves my previous website bibliography, with additional conference contributions from my 2026 CV. Some older records retain their original bibliographic formatting. For current metadata, consult the publication profiles above.
+
 ### Journals
-1. Sobhi Alfayoumi, Joan Melia, Xavier Vilajosana. “Adapting LoRaWAN to the Open-RAN Architecture”. IEEE Network. June 2025 (Accepted Pending publication)
 
 1. Andrés Seré, Mohammed Alsultan, Leonardo Steinfeld, Pablo Pérez-Nicoli, Xavier Vilajosana and Joan Melià-Seguí, “Extending temperature range of UHF RFID sensors for industrial applications”. IEEE Sensors Letters. January 2025
 
@@ -280,6 +340,11 @@ Publications
 
 ### Conferences
 
+1. G. Boquet, J. Ciriquian, F. Adelantado, X. Vilajosana. Assessing Handover Frequency Effects on mMTC and eMBB Services in 5G Non-Terrestrial Networks. IEEE GLOBECOM Workshops, 2024.
+
+1. L. Scalambrin, A. Zanella, X. Vilajosana. LoRa multi-hop networks for monitoring underground mining environments. IEEE GLOBECOM Workshops, 2023.
+
+
 
 1. Alfayoumi, S., & Vilajosana, X. (2022, June). Attacker Identification In LoRaWAN Through Physical Channel Fingerprinting. In 2022 IEEE 95th Vehicular Technology Conference:(VTC2022-Spring) (pp. 1-5). IEEE.
 
@@ -413,8 +478,7 @@ Publications
   
 50.  Joan Manuel Marqués, Leandro Navarro ,Xavier Vilajosana, Toni Ribes  “Autonomous and self-sufficient groups: the next step on collaborative environments” XII JORNADAS DE CONCURRENCIA Y SISTEMAS DISTRIBUIDOS June 2004 Las Navas Del Marqués, Ávila, Spain.
 
-Demos and Tutorials
--------------------
+### Demos and Tutorials
 
 1.  Alda Xhafa, Pere Tuset, Xavier Vilajosana. Wireless PID Control of a Thermal Process using an Ultra-Low Cost LWIR camera. IEEE Sensors 2017. Glasgow, Scotland, UK. November 2017. \[**2nd Best Demo Award**\].
   
@@ -428,12 +492,190 @@ Demos and Tutorials
   
 6.  Pere Tuset, Francisco Vázquez, Jesus Alonso, Luis Alonso, Xavier Vilajosana. “Demonstrating Low-Power Distributed Queuing for Active RFID Communications at 433 MHz”. IEEE International Conference on Computer Communications(INFOCOM). Toronto, Canada. May, 2014. (Best Runner Up Demo INFOCOM 2014 Award)
 
-Academic Publications
----------------------
+### Academic Publications
 
 1.  Xavier Vilajosana Guillén, Miquel Font Rosselló, Eduard Lara Ochoa, René Serral i Gracià, “Estructura de Xarxes de Computadors” ,Eureca Media S.L. FUOC 2011 ISBN: 978-84-693-9180-8,Dipòsit legal: B-1.437-2011. 1st edition Feb.2011 (Book)
 
-* * *
+</details>
 
-\[[Update Entry]( https://github.com/)\]  
-Last modified: Thu, 23 May 2022
+## Standards
+
+A central part of my research has been translating new networking concepts into interoperable technologies. I contributed to IEEE 802.15.4 TSCH research and to the IETF activities on 6TiSCH, deterministic networking (DetNet) and reliable and available wireless (RAW).
+
+### IETF RFCs
+
+- **[RFC 9033](https://www.rfc-editor.org/rfc/rfc9033)** · 2021 — 6TiSCH Minimal Scheduling Function (MSF).
+- **[RFC 9030](https://www.rfc-editor.org/rfc/rfc9030)** · 2021 — An Architecture for IPv6 over the Time-Slotted Channel Hopping (TSCH) Mode of IEEE 802.15.4.
+- **[RFC 8578](https://www.rfc-editor.org/rfc/rfc8578)** · 2019 — Deterministic Networking Use Cases.
+- **[RFC 8480](https://www.rfc-editor.org/rfc/rfc8480)** · 2018 — 6TiSCH Operation Sublayer (6top) Protocol (6P).
+- **[RFC 8180](https://www.rfc-editor.org/rfc/rfc8180)** · 2017 — Minimal IPv6 over the TSCH Mode of IEEE 802.15.4e (6TiSCH) Configuration.
+
+### Open technologies
+
+I have contributed to [OpenWSN](https://github.com/openwsn-berkeley), an open-source implementation of standards-based low-power wireless networking, and to OpenMote, an open hardware platform for industrial IoT prototyping. These initiatives bring together research, teaching, experimentation and standardization.
+
+<details class="xv-archive" markdown="1">
+<summary>Additional IETF Internet-Drafts</summary>
+
+- X. Vilajosana, P. Tuset, B. Martinez, J. Muñoz. [Global Time Distribution in 6TiSCH Networks](https://datatracker.ietf.org/doc/draft-vilajosana-6tisch-globaltime/), 2018.
+- J. Muñoz, X. Vilajosana, T. Chang. [Problem Statement for Generalizing 6TiSCH to Multiple PHYs](https://datatracker.ietf.org/doc/draft-munoz-6tisch-multi-phy-nodes/), 2018.
+
+</details>
+
+## Technology transfer
+
+I have always been interested in bridging the gap between scientific discovery and practical engineering. My industrial research and entrepreneurial work have ranged from wireless monitoring and positioning to embedded sensing and additive manufacturing.
+
+<div class="xv-grid">
+  <div class="xv-card"><strong>Worldsensing</strong><p>Co-founder and external technology advisor. Wireless sensing and monitoring for infrastructure and industrial environments.</p></div>
+  <div class="xv-card"><strong>HP Labs</strong><p>Led thermal control R&amp;D for Multi Jet Fusion 3D printing, contributing to 25 patents during this period.</p></div>
+  <div class="xv-card"><strong>Industrial collaborations</strong><p>Research with Texas Instruments, Cisco and other industrial partners on IoT, localization and low-power systems.</p></div>
+</div>
+
+### Patents
+
+I have co-invented **32 patents**, spanning wireless networks, sensing, positioning and additive manufacturing. A substantial part of this portfolio has been exploited by industry.
+
+[Patent records at UOC](https://recerca.uoc.edu/investigadores/882869/detalle?lang=en) · [Google Patents](https://patents.google.com/?inventor=Xavier+Vilajosana)
+
+<details class="xv-archive" markdown="1">
+<summary>Selected patent applications — historical record</summary>
+
+1. Borja Martinez, Guillem Boquet, Xavier Vilajosana, Anand Ganesh Dabak, Jianwei Zhou,Kaichien Tsai, Danil Shalumov. ADAPTIVE ANCHOR SELECTION AND TARGET POSITION ESTIMATION. US Patent application: 17/522,732. Filed on Nov 9, 2021. 
+
+1.  Jon Lejarreta, Joan Melia, Xavier Vilajosana. "Systems for detecting moisture and methods". PCT/EP2020/080466. OEPM. 29 October 2020
+
+1.  Borja Martinez, Xavier Vilajosana, Cristina Cano, Marc Guerrero. "ENABLING A COMPUTING RESOURCE OF A COMPUTING POOL". PCT/EP2019/086049. EPO. 19 December 2019
+
+1.  Xavier Vilajosana, Joan Melia. "MOISTURE SENSORS". PCT/EP18382616.3. OEPM. 17 August 2018
+
+1.  Xavier Vilajosana, Borja Martinez, Ferran Adelantado, Pere Tuset. “DRIFT CORRECTION IN A WIRELESS NETWORK”. PCT/EP2016/067541. EPO. 22 July 2016.
+  
+1.  Xavier Vilajosana. CONTROLLING HEATING IN ADDITIVE MANUFACTURING. PCT/US2016/043667. 20 July 2016
+  
+1.  Pere Tuset, Sheila Cabello, Xavier Vilajosana. “Printhead Maintenance Apparatus” PCT/US2016/043866. 25 July 2016. 
+  
+1.  Pere Tuset, Sheila Cabello, Xavier Vilajosana. “Indication of Similarity for Drop Detector Signals”. PCT/US2016/043887. 25 July 2016
+  
+1.  Francesc Salas Roura, Gonzalo Gaston, Xavier Vilajosana. CONNECTION DETERMINATION IN PRINTING APPARATUS PCT/EP2016/064760. June 2016
+  
+1.  Xavier Vilajosana, Sascha De Pena, Sebastia Cortes. PRINTER WARMING DEVICE CONTROL. PCT/US2016/032078. May 2016
+  
+1.  Xavier Vilajosana, Sascha De Pena, Sergi Puigardeu, David Ramirez. TEMPERATURE CONTROL PRIOR TO FUSION. PCT/EP2016/060698. May 2016
+  
+1.  Pol Fornos, Sergi Puigardeu, Xavier Vilajosana. “Thermal Contributions Between Layers”. PCT/EP2016/060665. May 2016
+  
+1.  Xavier Vilajosana, Marina Ferran Farras, Esteve Comas “Increased fusing reliability by fuse lamp load balancing in 3D Multijet Fusion” 84471365. PD020365PCT. May 2016.
+  
+10.  Vilajosana, Xavier, Sergi Puigardeu, Pol Fornos, David Ramirez, Sacha de Pena BUILD SURFACE HEAT CONTROL. PCT/EP2016/056961. April 2016
+  
+11.  Vilajosana, Xavier, Cortes, Sebastia, Dominguez, Pablo, Diego Javier Mostaccio, Sascha de Pena “Detecting Recoater and Powder Delivery failures using thermal information in 3D MJF”.PCT/EP2016/056059. April 2016
+  
+12.  Vilajosana, Xavier, Cortes, Sebastia, Dominguez, Pablo “MONITORING DELIVERY OF BUILD MATERIAL IN ADDITIVE MANUFACTURING SYSTEMS”. PCT/EP2016/056055
+  
+13.  Marina Ferran, Juan Manuel Valero, Xavier Vilajosana. DETERMINING TEMPERATURE OF PRINT ZONE IN ADDITIVE MANUFACTURING SYSTEM. Oct 27, 2015. PCT/EP2015/074914.
+  
+14.  Xavier Vilajosana, Sebastia Cortes, Yngvar Rossow. Dynamic Fusing Using Image and Temperature Information in 3D MJF. Oct 05, 2015. PCT/EP2015/072937
+  
+15.  Xavier Vilajosana, Sebastia Cortes, Yngvar Rossow TEMPERATURE DETERMINATION IN ADDITIVE MANUFACTURING SYSTEMS Sept 28, 2015. PCT/EP2015/072289
+  
+16.  Xavier Vilajosana, Pol Fornos, David Ramirez, Sergio Puigardeu, Alejandro Manuel De Pena FILTERING TEMPERATURE DISTRIBUTION DATA OF BUILD MATERIAL Aug 20, 2015 PCT/US2015/046020
+  
+17.  Xavier Vilajosana, Pere Tuset, Diego Javier Mostaccio. THERMAL CONTROL SYSTEMS AND METHODS THEREFOR. PCT/EP2015/066787. 22 Jul 2015
+  
+18.  Xavier Vilajosana, Pere Tuset, Diego Javier Mostaccio. OBJECT GENERATION TEMPERATURE MEASUREMENT. PCT/EP2015/066675. 22 Jul 2015
+  
+19.  Xavier Vilajosana, Sebastia Cortes i Herms, Alejandro Manuel De Peña. GENERATING THREE-DIMENSIONAL OBJECTS. 17 Apr 2015 PCT/US2015/026355 84159782 700220319WO01
+  
+20.  Xavier Vilajosana, Pol Fornos, Sergio Puigardeu, David Ramirez, “Determining a parameter of a process associated with a 3D printing process” PCT/EP2015/058061. 700220583WO01 Apr 14, 2015
+  
+21.  Xavier Vilajosana, Alejandro Manuel De Pena, Sebastia Cortes i Herms. FABRICATING THREE DIMENSIONAL OBJECTS 28 Jan 2015 PCT/EP2015/051963, 84114272, 700220024WO01
+  
+22.  Xavier Vilajosana, Sebastia Cortes i Herms, Yngvar Rossow Sethne. DETERMINING HEATER MALFUNCTION 28 Jan 2015, PCT/US2015/013223, 84117343, 700219041WO01
+  
+23.  Sebastia Cortes i Herms, Xavier Vilajosana, Jun Zeng. PRINT DEAD ZONE IDENTIFICATION 28 Jan 2015 PCT/US2015/013225, 84117347, 700219042WO01
+  
+24.  Xavier Vilajosana, Pere Tuset, Pol Fornos. ANTICIPATING MAINTENANCE IN A PRINTING DEVICE 28 Jan 2015, PCT/US2015/011109, 84117390, 700219023WO01
+  
+25.  Pere Tuset, Xavier Vilajosana. “Method and apparatus for sending and receiving data in a machine to machine wireless network”. PCT/EP2013/061296 N/Ref.: 20121318 ID02626968. WO2014/191052 A1
+  
+26.  Xavier Vilajosana,Sebastia Cortes,Yngvar Rossow. “Lamp Control using image and temp feedback in 3D LAP sintering”. PCT/EP2014/071240 N/Ref.: 700218721WO01
+  
+27.  Sebastia Cortes, Xavier Vilajosana, Scott White. “Optimal cool-down time calculation based on batch content” PCT/US2014/58337 N/Ref.: 700218652WO01
+  
+28.  Sebastia Cortes, Jun Zeng, Xavier Vilajosana. “Virtual Build Beds for 3D printers”. PCT/US2014/58158. N/Ref.: 700218894WO01
+
+</details>
+
+## PhD supervision
+
+Mentoring doctoral researchers is one of the most rewarding parts of my academic work. Many of the theses I have supervised have developed in close collaboration with industry or within Marie Skłodowska-Curie programmes, linking scientific contributions to practical challenges.
+
+### Current doctoral research
+
+- **Santiago Dente** (2026–2029) — Biodegradable ambient IoT, EIC Pathfinder GAIA.
+
+### Doctoral alumni (as listed in my 2026 CV)
+
+| Researcher | Thesis research | Year |
+|:--|:--|:--|
+| Luca Scalambrin | TDMA-enabled LoRaWAN networks | 2026 |
+| Jon Lejarreta | Passive sensing technologies | 2025 |
+| Sobhi Alfayoumi | LPWAN anomaly detection | 2025 |
+| David Arnaiz | Adaptive energy management in wireless structural health monitoring | 2024 |
+| Sergio Galve | Predictive maintenance in industrial cooling systems | 2022 |
+| Ioana Suciu | Energy-aware optimization for low-power radio technologies | 2020 |
+| Marc Domingo | Secure mobile P2P systems and wireless sensor networks | 2017 |
+| Pere Tuset | Active RFID systems in the 433 MHz band | 2015 |
+| Albert Anglès | Physical-layer evaluation of wireless sensor networks for smart cities | 2013 |
+
+I welcome conversations with prospective doctoral researchers and collaborators interested in sustainable IoT, wireless systems and related research areas.
+
+## Recognition and community
+
+- ICREA Academia distinction.
+- Fulbright fellowship at UC Berkeley.
+- IEEE Senior Member and founding member of the IEEE Sensors Council in Spain.
+- Award-winning demonstrations at IEEE INFOCOM and IEEE Sensors, and tutorials at leading international conferences.
+- IBM SmartCamp Global award (2011), as part of Worldsensing.
+
+## Beyond research
+
+Outside academia, I enjoy the mountains, trail running and cycling. I am also drawn to mathematics, philosophy and literature, and I write poetry in Catalan. These interests offer me different ways of looking at the world, beyond the questions I explore through science and engineering.
+
+### Mirall · Poemes
+
+<div lang="ca">
+  <p>Una petita mostra de <em>Mirall</em>, un recull de poemes en català. Una mirada sobre la identitat, la llibertat, el temps i les preguntes que ens acompanyen.</p>
+  <article class="xv-poem">
+    <h3>Mirall</h3>
+    <p>Caminem sobre un mirall,<br><span style="padding-left:1.1em">Descalços</span></p>
+    <p>i tracem un mateix camí<br><span style="padding-left:1.7em">Lliures</span></p>
+    <p>sense que els nostres peus es trobin<br><span style="padding-left:1.1em">Captius</span></p>
+    <p>Compartim un viatge des de costats oposats<br><span style="padding-left:.8em">Inevitablement.</span></p>
+  </article>
+  <article class="xv-poem">
+    <h3>Terra</h3>
+    <p>Tinc por del que vindrà<br>
+    i enfonso la mà a la terra<br>
+    esperant trobar una resposta,<br>
+    però només faig germinar preguntes<br>
+    que no sé contestar.</p>
+  </article>
+  <article class="xv-poem">
+    <h3>Lluna</h3>
+    <p>Com la Lluna,<br>captiva de la Terra,</p>
+    <p>només de nit em veus<br>i en silenci transito,</p>
+    <p>lliure per uns instants<br>del lligam que m’imposo</p>
+    <p>a una realitat que gravita<br>i de la qual no puc fugir.</p>
+    <p>Però en el silenci<br>sóc lliure de tot</p>
+    <p>i amb la meva llum pròpia<br>veig el veritable camí.</p>
+  </article>
+  <p class="xv-muted">© Xavier Vilajosana · <em>Mirall</em></p>
+</div>
+
+---
+
+**Contact** · Wireless Networks Research Lab (WiNe), Universitat Oberta de Catalunya, Rambla del Poblenou 156, 08018 Barcelona, Catalonia, Spain · [xvilajosana@uoc.edu](mailto:xvilajosana@uoc.edu)
+
+<p class="xv-muted">Last updated: November 2026 · <a href="https://github.com/xvilajosana/xvilajosana.github.io/blob/master/index.md">Page source on GitHub</a></p>
