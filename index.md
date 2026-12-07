@@ -669,15 +669,6 @@ Outside academia, I enjoy the mountains, trail running and cycling. I am also dr
     però només faig germinar preguntes<br>
     que no sé contestar.</p>
   </article>
-  <article class="xv-poem">
-    <h3>Lluna</h3>
-    <p>Com la Lluna,<br>captiva de la Terra,</p>
-    <p>només de nit em veus<br>i en silenci transito,</p>
-    <p>lliure per uns instants<br>del lligam que m’imposo</p>
-    <p>a una realitat que gravita<br>i de la qual no puc fugir.</p>
-    <p>Però en el silenci<br>sóc lliure de tot</p>
-    <p>i amb la meva llum pròpia<br>veig el veritable camí.</p>
-  </article>
   <p class="xv-muted">© Xavier Vilajosana · <em>Mirall</em></p>
 </div>
 
